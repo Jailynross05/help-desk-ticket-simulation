@@ -5,7 +5,7 @@
 - Employee: Sarah Miller
 - Department: Accounting
 - Priority: High
-- Status: Open
+- Status: Resolved
 - Assigned Technician: IT Support
 
 ## User Complaint
