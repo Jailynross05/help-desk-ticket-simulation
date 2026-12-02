@@ -17,23 +17,31 @@ in the office seems fine."
 Investigation has not yet been completed.
 
 ## Troubleshooting Steps
-1. Verify Wi-Fi connection.
-2. Check IP configuration using ipconfig.
-3. Test connectivity to the default gateway.
-4. Test external IP connectivity.
-5. Test DNS resolution using nslookup.
-
+1. Ran ipconfig / all to inspect network configuration.
+   Result: Valid Configuration
+2. Ran ping against the default gateway.
+   Result: Successful
+3. Ran ping 8.8.8.8
+   Result: Successful
+4. Ran nslookup google.com
+   Result: Failed
 ## Root Cause
-Pending investigation.
+The issue was caused by a DNS resolution failure on Sarah's workstation. The computer had a valid IP address and could successfully communicate with the network and external IP addresses. However, DNS lookups were failing, preventing the computer from translating website names into IP addresses.
 
 ## Resolution
-Pending investigation.
+The workstation's DNS configuration was corrected to use the organization's approved DNS server. DNS resolution was tested again using nslookup, and successful results were confirmed. Sarah was then able to access websites normally.
 
 ## Prevention
-Pending investigation.
+-Ensure workstations receive the correct DNS settings through DHCP.
+
+-Monitor DNS server availability and performance.
+
+-Include DNS resolution checks in the standard network troubleshooting process.
+
+-Educate employees on reporting connectivity issues promptly.
 
 ## Final Status
-Open
+Resolved. DNS configuration was corrected, successful name resolution was verified, and Sarah confirmed that she could access websites normally.
 
 ## Technical Skills Demonstrated
 - Network troubleshooting
