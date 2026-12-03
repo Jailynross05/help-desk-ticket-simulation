@@ -20,7 +20,7 @@ Initial investigation showed that Windows boot time and Application start time w
 2. Checked local storage capacity
   Result: 3GB Free of 475GB (<1% of free storage)
 3. Checked startup applications
-  Result: 3 unknown applications using majority of resources on startup
+  Result: Three unfamiliar applications were identified as significant resource     consumers during startup
 4. Checked for Windows updates
   Result: Pending updates ready for installation 
 5. Checked Application and System logs
@@ -30,7 +30,7 @@ Initial investigation showed that Windows boot time and Application start time w
 The workstation experienced severe performance degradation caused by a lack of available storage and high resource utilization. There were 3 applications that were potentially causing startup times to be slow because of the extensive amount of resources being used. These applications were using 10% of CPU usage, over 200GB of local storage, and about 10GB of memory. Further investigation determined that the applications were unnecessary but not malicious. Their resource consumption, combined with critically low available storage, contributed to the workstation's performance problems.
 
 ## Resolution
-The workstation's data was backed up to approved cloud storage and verified. The hard drive was cleaned of the unnecessary applications and files, and checked for malware. Malware check came back clean. Available storage was restored and startup times have returned to normal. Pending Windows updates were installed successfully, and automatic updates were enabled. Performance was retested, and has returned to normal operating standards.
+The workstation's data was backed up to approved cloud storage and verified. The hard drive was cleaned of the unnecessary applications and files, and checked for malware. A malware scan completed with no threats detected. Available storage was restored and startup times have returned to normal. Pending Windows updates were installed successfully, and automatic updates were enabled. Performance was retested, and has returned to normal operating standards.
 
 ## Prevention
 - Ensure employee downloads applications from verified sources
