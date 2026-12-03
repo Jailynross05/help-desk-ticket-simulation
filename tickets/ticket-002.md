@@ -2,10 +2,10 @@
 # Ticket HD-002: Slow Computer Performance
 
 ## Ticket Information
+- Employee: James Wilson
 - Priority: Medium
-- Status: Open
+- Status: Resolved
 - Department: Human Resources
-- Date:12/3/2026
 - Assigned Technician: IT Support
 
 ## User Complaint
@@ -27,10 +27,10 @@ Initial investigation showed that Windows boot time and Application start time w
   Result: No error logs
 
 ## Root Cause
-The issue was caused by a lack of available storage and a multitude of misused resources. There were 3 applications believed to be malware, that were causing startup times to be slow because of the extensive amount of resources being used. These applications were also responsible for the majority of used space in local storage. There was also pending Windows updates that contributed to long buffering durations.
+The workstation experienced sever performance degradation caused by a lack of available storage and high resource utilization. There were 3 applications that were causing startup times to be slow because of the extensive amount of resources being used. These applications were also responsible for the majority of used space in local storage. Further investigation required to determine whether these applications were unnecessary or malicious. There was also pending Windows updates that contributed to long buffering durations.
 
 ## Resolution
-The workstation's data was backed up to Cloud storage and the hard drive was purged. After reinstallation of Operating System and company configurations, startup times have returned to normal. Windows is fully updated and automatic updates are enabled.
+The workstation's data was backed up to Cloud storage and verified. The hard drive was cleaned of the unnecessary applications and files, and checked for malware. Availible storage was restored and startup times have returned to normal. Windows is fully updated and automatic updates are enabled. Performance was retested, and has returned to normal operating standards.
 
 ## Prevention
 -Ensure employee downloads applications from verified sources
@@ -39,9 +39,13 @@ The workstation's data was backed up to Cloud storage and the hard drive was pur
 -Integrate administration boundaries to prevent downloading malware
 
 ## Final Status
-Resolved. Workstation's hard drive is free of unknown applications and has more than 50% of free storage. Windows up to date, and Justin has confirmed normal startup times.
+Resolved. Workstation's hard drive is free of unnecessary applications and has more than 50% of free storage. CPU usage 6%, Memory usage at 38%, Disk usage at 2%. Windows up to date, and James has confirmed normal startup times.
 
 ## Technical Skills Demonstrated
-- 
--
+- Windows performance troubleshooting
+- Task Manager and Resource Monitor
+- Storage Management
+- Startup application analysis
+- Windows Update management
+- Technical Documentation
 
