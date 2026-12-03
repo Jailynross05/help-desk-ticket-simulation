@@ -1,18 +1,18 @@
 
-# Ticket HD-XXX: [Issue Title]
+# Ticket HD-002: Slow Computer Performance
 
 ## Ticket Information
-- Priority:
-- Status:
-- Department:
-- Date:
+- Priority: Medium
+- Status: Open
+- Department: Human Resources
+- Date:12/3/2026
 - Assigned Technician: IT Support
 
 ## User Complaint
-[Describe the reported issue.]
+Employee reports their Windows computer has become unusually slow. Applications take a long time to open, and the computer frequently freezes.
 
 ## Initial Diagnosis
-[Explain what you investigated.]
+
 
 ## Troubleshooting Steps
 1.
