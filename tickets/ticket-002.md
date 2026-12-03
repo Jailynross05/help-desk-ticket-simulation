@@ -27,16 +27,19 @@ Initial investigation showed that Windows boot time and Application start time w
   Result: No error logs
 
 ## Root Cause
-[Explain what caused the problem.]
+The issue was caused by a lack of available storage and a multitude of misused resources. There were 3 applications believed to be malware, that were causing startup times to be slow because of the extensive amount of resources being used. These applications were also responsible for the majority of used space in local storage. There was also pending Windows updates that contributed to long buffering durations.
 
 ## Resolution
-[Explain how the issue was resolved.]
+The workstation's data was backed up to Cloud storage and the hard drive was purged. After reinstallation of Operating System and company configurations, startup times have returned to normal. Windows is fully updated and automatic updates are enabled.
 
 ## Prevention
-[Explain how to prevent the issue from happening again.]
+-Ensure employee downloads applications from verified sources
+-Installed malware detector to automatically fight off malware
+-Educate employees on the potential dangers of malware
+-Integrate administration boundaries to prevent downloading malware
 
 ## Final Status
-Resolved / Escalated / Pending
+Resolved. Workstation's hard drive is free of unknown applications and has more than 50% of free storage. Windows up to date, and Justin has confirmed normal startup times.
 
 ## Technical Skills Demonstrated
 - 
