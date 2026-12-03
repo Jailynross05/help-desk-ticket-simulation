@@ -14,17 +14,22 @@ but I can't access any websites. Everyone else
 in the office seems fine."
 
 ## Initial Diagnosis
-Investigation has not yet been completed.
+Initial investigation indicated that the workstation had network connectivity but could not resolve website domain names. Further DNS testing was required to identify the cause.
 
 ## Troubleshooting Steps
 1. Ran ipconfig / all to inspect network configuration.
-   Result: Valid Configuration
+   Result: Valid Configuration, Incorrect DNS Server
 2. Ran ping against the default gateway.
    Result: Successful
 3. Ran ping 8.8.8.8
    Result: Successful
 4. Ran nslookup google.com
    Result: Failed
+5. Updated DNS configuration to use approved organizational DNS server.
+6. Ran nslookup google.com again
+   Result: Success
+7. Tested website access
+   Result: Websites loaded successfully
 ## Root Cause
 The issue was caused by a DNS resolution failure on Sarah's workstation. The computer had a valid IP address and could successfully communicate with the network and external IP addresses. However, DNS lookups were failing, preventing the computer from translating website names into IP addresses.
 
