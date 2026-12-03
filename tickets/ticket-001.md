@@ -17,8 +17,8 @@ in the office seems fine."
 Initial investigation indicated that the workstation had network connectivity but could not resolve website domain names. Further DNS testing was required to identify the cause.
 
 ## Troubleshooting Steps
-1. Ran ipconfig / all to inspect network configuration.
-   Result: Valid Configuration, Incorrect DNS Server
+1. Ran ipconfig /all to inspect network configuration.
+   Result: Valid IPv4 Configuration, Incorrect DNS Server
 2. Ran ping against the default gateway.
    Result: Successful
 3. Ran ping 8.8.8.8
