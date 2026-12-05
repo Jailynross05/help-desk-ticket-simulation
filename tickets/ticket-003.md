@@ -4,7 +4,7 @@
 ## Ticket Information
 - Employee: Jessica Mitchell
 - Priority: Medium
-- Status:
+- Status: Resolved
 - Department: Accounting
 - Assigned Technician: IT Support
 
@@ -20,24 +20,33 @@ User is unable to open Excel application. Startup process is interrupted and can
 2. Check Event Viewer
    Result: Application error entry for EXCEL.EXE, Event ID 1000
    Details of the error include; Faulting module-VBE7.DLL, Exception                 code-0xc0000005, Fault offset-0x000000000001a2b4
-3. Attempt to launch application in safe ode using "excel /safe"
+3. Attempt to launch application in safe mode using "excel /safe"
    Result: Excel successfully opened in safe mode without crashing
 4. Investigate application add-ons
    Result: There are three add-ons installed. One of which is a third party          accounting automation add-on
+5. Remove or update faulty add-in
+   Result: Organization approved update installed for faulty add-in
+6. Launch Excel normally with all add-ins enabled
+   Result: Application opened successfully without crashing
 
 ## Root Cause
-[Explain what caused the problem.]
+The Excel application was not able to complete startup and would be terminated unexpectedly. After investigating event viewer records, and deciphering event details it was confirmed that the component associated with automation was failing. After reviewing the installed add-ins in safe mode, a third-party accounting automation add-in was found. The add-in was disabled and the application was able to be relaunched normally. This showed that in conjunction with the former automation module error, and the third-party add-in hindering startup it showed the add-in to be faulty.
 
 ## Resolution
-[Explain how the issue was resolved.]
+After finding the add-in to be the cause of the problem, an update or removal was needed. An organization approved update was available for installation. After installing the update, the add-in was reenabled. Excel was able to be launched and sustained without crashing.
 
 ## Prevention
-[Explain how to prevent the issue from happening again.]
+- Make sure to update all application add-ins when possible
+- Test add-ins when troubleshooting startup failures
+- Verify software compatibility before enabling add-ins 
 
 ## Final Status
-Resolved / Escalated / Pending
+Resolved. All add-ins for Excel are up-to-date, and Jessica has confirmed that the application is able to be launched without termination.
 
 ## Technical Skills Demonstrated
-- 
--
+- Event Viewer crash investigation
+- Safe mode application launch
+- COM add-in management
+- Root cause isolation using process of elimination
+-Technical Documentation
 
