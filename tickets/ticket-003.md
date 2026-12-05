@@ -24,15 +24,16 @@ User is unable to open Excel application. Startup process is interrupted and can
    Result: Excel successfully opened in safe mode without crashing
 4. Investigate application add-ons
    Result: There are three add-ons installed. Microsoft Power Pivot, Adobe           PDFMaker, and a third-party accounting automation add-in.
-5. Re-enable each COM add-in individually and test Excel after each one
+5. Launch Excel normally with all add-ins disabled.
+6. Re-enable each COM add-in individually and test Excel after each one
    Result: Excel launched successfully with Power Pivot and PDFMaker, but crashed    when enabling the third-party add-in
-5. Remove or update faulty add-in
+7. Remove or update faulty add-in
    Result: Organization approved update installed for faulty add-in
-6. Launch Excel normally with all add-ins enabled
+8. Launch Excel normally with all add-ins enabled
    Result: Application opened successfully without crashing
 
 ## Root Cause
-After investigating event viewer records, and deciphering event details Event Viewer recorded an Application Error (Event ID 1000), identifying VBE7.DLL as the faulting module and reporting exception code 0xc0000005. Additional investigation showed that Excel was able to be launched with Power Pivot and PDFMaker enabled, but not with the third party add-in. An outdated third-party Accounting Automation COM add-in was causing Excel to terminate unexpectedly during startup.
+Event Viewer recorded an Application Error (Event ID 1000) for EXCEL.EXE, identifying VBE7.DLL as the faulting module and reporting exception code 0xc0000005. Additional investigation showed that Excel was able to be launched with Power Pivot and PDFMaker enabled, but not with the third party add-in. An outdated third-party Accounting Automation COM add-in was causing Excel to terminate unexpectedly during startup.
 
 
 ## Resolution
