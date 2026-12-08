@@ -1,15 +1,15 @@
 
-# Ticket HD-XXX: [Issue Title]
+# Ticket HD-004: Windows User Profile Corruption
 
 ## Ticket Information
-- Priority:
-- Status:
-- Department:
-- Date:
+-Employee: Marcus Thompson
+- Priority: Medium
+- Status: 
+- Department: Finance
 - Assigned Technician: IT Support
 
 ## User Complaint
-[Describe the reported issue.]
+"I logged into my computer this morning, but everything looks different. My desktop icons are missing, my background reset, and some of my personal settings are gone. My files don't seem to be where they normally are."
 
 ## Initial Diagnosis
 [Explain what you investigated.]
